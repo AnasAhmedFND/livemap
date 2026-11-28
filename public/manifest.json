@@ -1,0 +1,25 @@
+{
+  "name": "LiveMap",
+  "short_name": "LiveMap",
+  "description": "Stay Connected with the People Who Matter Most",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#031627",
+  "theme_color": "#031627",
+  "icons": [
+    {
+      "src": "/icons/icon-s.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-b.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
